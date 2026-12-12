@@ -14,13 +14,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-05-11",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-05-12",
-          "time": null
+          "date": "2018-05-11",
+          "time": "15:50"
         },
         {
           "session": "RACE",
@@ -57,13 +57,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-06-22",
-          "time": null
+          "time": "08:25"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-06-23",
-          "time": null
+          "date": "2018-06-22",
+          "time": "16:50"
         },
         {
           "session": "RACE",
@@ -100,13 +100,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-06-29",
-          "time": null
+          "time": "07:35"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-06-30",
-          "time": null
+          "date": "2018-06-29",
+          "time": "15:50"
         },
         {
           "session": "RACE",
@@ -143,13 +143,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-07-06",
-          "time": null
+          "time": "07:35"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-07-07",
-          "time": null
+          "date": "2018-07-06",
+          "time": "16:05"
         },
         {
           "session": "RACE",
@@ -186,13 +186,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-07-27",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2018-07-28",
-          "time": null
+          "time": "08:45"
         },
         {
           "session": "RACE",
@@ -229,13 +229,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-08-24",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-08-25",
-          "time": null
+          "date": "2018-08-24",
+          "time": "15:50"
         },
         {
           "session": "RACE",
@@ -272,13 +272,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-08-31",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-09-01",
-          "time": null
+          "date": "2018-08-31",
+          "time": "15:50"
         },
         {
           "session": "RACE",
@@ -315,13 +315,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-09-28",
-          "time": null
+          "time": "06:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-09-29",
-          "time": null
+          "date": "2018-09-28",
+          "time": "14:50"
         },
         {
           "session": "RACE",
@@ -358,13 +358,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2018-11-23",
-          "time": null
+          "time": "06:15"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2018-11-24",
-          "time": null
+          "date": "2018-11-23",
+          "time": "11:00"
         },
         {
           "session": "RACE",

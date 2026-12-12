@@ -13,48 +13,48 @@
 # Note: Jerez (round 7) supported the FIA Formula 2 round, not a Grand Prix.
 
 Round 1 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2017-05-12 TBD | Practice
-2017-05-13 TBD | Qualifying
+2017-05-12 14:45 UTC | Practice
+2017-05-13 07:45 UTC | Qualifying
 2017-05-13 15:15 UTC | Feature Race | Winner: Nirei Fukuzumi | Team: ART Grand Prix
 2017-05-14 07:25 UTC | Sprint
 
 Round 2 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2017-07-07 TBD | Practice
-2017-07-08 TBD | Qualifying
+2017-07-07 15:50 UTC | Practice
+2017-07-08 07:45 UTC | Qualifying
 2017-07-08 15:20 UTC | Feature Race | Winner: George Russell | Team: ART Grand Prix
 2017-07-09 07:15 UTC | Sprint
 
 Round 3 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2017-07-14 TBD | Practice
-2017-07-15 TBD | Qualifying
+2017-07-13 15:45 UTC | Practice
+2017-07-14 15:05 UTC | Qualifying
 2017-07-15 15:30 UTC | Feature Race | Winner: George Russell | Team: ART Grand Prix
 2017-07-16 07:10 UTC | Sprint
 
 Round 4 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2017-07-28 TBD | Practice
-2017-07-29 TBD | Qualifying
+2017-07-28 15:50 UTC | Practice
+2017-07-29 07:45 UTC | Qualifying
 2017-07-29 15:20 UTC | Feature Race | Winner: Jack Aitken | Team: ART Grand Prix
 2017-07-30 07:15 UTC | Sprint
 
 Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2017-08-25 TBD | Practice
-2017-08-26 TBD | Qualifying
+2017-08-25 06:30 UTC | Practice
+2017-08-25 15:10 UTC | Qualifying
 2017-08-26 15:30 UTC | Feature Race | Winner: George Russell | Team: ART Grand Prix
 2017-08-27 06:55 UTC | Sprint
 
 Round 6 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2017-09-01 TBD | Practice
+2017-09-01 16:15 UTC | Practice
 2017-09-02 TBD | Qualifying
 2017-09-03 06:50 UTC | Feature Race | Winner: George Russell | Team: ART Grand Prix
 
 Round 7 | Jerez Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: yes | Country: ES | Official: Jerez Grand Prix
-2017-10-06 TBD | Practice
-2017-10-07 TBD | Qualifying
+2017-10-06 08:00 UTC | Practice
+2017-10-06 12:00 UTC | Qualifying
 2017-10-07 09:00 UTC | Feature Race | Winner: Nirei Fukuzumi | Team: ART Grand Prix
 2017-10-08 09:00 UTC | Sprint
 
 Round 8 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
-2017-11-24 TBD | Practice
-2017-11-25 TBD | Qualifying
+2017-11-24 06:00 UTC | Practice
+2017-11-24 11:10 UTC | Qualifying
 2017-11-25 05:25 UTC | Feature Race | Winner: Niko Kari | Team: Arden International
 2017-11-26 05:50 UTC | Sprint

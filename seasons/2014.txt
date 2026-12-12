@@ -11,55 +11,55 @@
 # Note: GP3 weekend format: Practice on Friday, Qualifying and Feature Race (Race 1) on Saturday, Sprint (Race 2) on Sunday, except where noted per round. No session start times are stated in the Wikipedia season or round articles for this season, so all sessions are TBD.
 
 Round 1 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2014-05-09 TBD | Practice
-2014-05-10 TBD | Qualifying
+2014-05-09 15:50 UTC | Practice
+2014-05-10 07:45 UTC | Qualifying
 2014-05-10 15:20 UTC | Feature Race | Winner: Alex Lynn | Team: Carlin
 2014-05-11 07:25 UTC | Sprint
 
 Round 2 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2014-06-20 TBD | Practice
-2014-06-21 TBD | Qualifying
+2014-06-20 15:50 UTC | Practice
+2014-06-21 07:45 UTC | Qualifying
 2014-06-21 15:20 UTC | Feature Race | Winner: Alex Lynn | Team: Carlin
 2014-06-22 07:25 UTC | Sprint
 
 Round 3 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2014-07-04 TBD | Practice
-2014-07-05 TBD | Qualifying
+2014-07-04 16:50 UTC | Practice
+2014-07-05 07:45 UTC | Qualifying
 2014-07-05 15:20 UTC | Feature Race | Winner: Jimmy Eriksson | Team: Koiranen GP
 2014-07-06 07:10 UTC | Sprint
 
 Round 4 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: yes | Country: DE | Official: German Grand Prix
-2014-07-18 TBD | Practice
-2014-07-19 TBD | Qualifying
+2014-07-18 15:50 UTC | Practice
+2014-07-19 07:45 UTC | Qualifying
 2014-07-19 15:20 UTC | Feature Race | Winner: Marvin Kirchhöfer | Team: ART Grand Prix
 2014-07-20 07:25 UTC | Sprint
 
 Round 5 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2014-07-25 TBD | Practice
-2014-07-26 TBD | Qualifying
+2014-07-25 15:50 UTC | Practice
+2014-07-26 07:45 UTC | Qualifying
 2014-07-26 15:20 UTC | Feature Race | Winner: Richie Stanaway | Team: Status Grand Prix
 2014-07-27 07:25 UTC | Sprint
 
 Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2014-08-22 TBD | Practice
-2014-08-23 TBD | Qualifying
+2014-08-22 15:50 UTC | Practice
+2014-08-23 07:45 UTC | Qualifying
 2014-08-23 15:20 UTC | Feature Race | Winner: Dean Stoneman | Team: Marussia Manor Racing
 2014-08-24 07:25 UTC | Sprint
 
 Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2014-09-05 TBD | Practice
-2014-09-06 TBD | Qualifying
+2014-09-05 15:50 UTC | Practice
+2014-09-06 07:45 UTC | Qualifying
 2014-09-06 15:20 UTC | Feature Race | Winner: Jimmy Eriksson | Team: Koiranen GP
 2014-09-07 07:25 UTC | Sprint
 
 Round 8 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
-2014-10-10 TBD | Practice
-2014-10-11 TBD | Qualifying
+2014-10-10 13:00 UTC | Practice
+2014-10-11 05:30 UTC | Qualifying
 2014-10-11 09:40 UTC | Feature Race | Winner: Dean Stoneman | Team: Koiranen GP
 2014-10-12 07:00 UTC | Sprint
 
 Round 9 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
-2014-11-21 TBD | Practice
-2014-11-22 TBD | Qualifying
+2014-11-21 06:00 UTC | Practice
+2014-11-21 11:10 UTC | Qualifying
 2014-11-22 08:05 UTC | Feature Race | Winner: Dean Stoneman | Team: Koiranen GP
 2014-11-23 09:00 UTC | Sprint

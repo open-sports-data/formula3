@@ -11,49 +11,49 @@
 # Note: 2019-2020 format: Practice and Qualifying on Friday, Feature Race on Saturday, Sprint on Sunday. The non-championship Macau round is excluded.
 
 Round 1 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2019-05-10 TBD | Practice
-2019-05-10 TBD | Qualifying
+2019-05-10 07:15 UTC | Practice
+2019-05-10 15:50 UTC | Qualifying
 2019-05-11 08:15 UTC | Feature Race | Winner: Robert Shwartzman | Team: Prema Racing
 2019-05-12 08:15 UTC | Sprint
 
 Round 2 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: yes | Country: FR | Official: French Grand Prix
-2019-06-21 TBD | Practice
-2019-06-21 TBD | Qualifying
+2019-06-21 07:25 UTC | Practice
+2019-06-21 15:50 UTC | Qualifying
 2019-06-22 08:30 UTC | Feature Race | Winner: Jehan Daruvala | Team: Prema Racing
 2019-06-23 07:55 UTC | Sprint
 
 Round 3 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2019-06-28 TBD | Practice
-2019-06-28 TBD | Qualifying
+2019-06-28 07:35 UTC | Practice
+2019-06-28 15:50 UTC | Qualifying
 2019-06-29 08:25 UTC | Feature Race | Winner: Jüri Vips | Team: Hitech Grand Prix
 2019-06-30 07:35 UTC | Sprint
 
 Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2019-07-12 TBD | Practice
-2019-07-12 TBD | Qualifying
+2019-07-12 07:35 UTC | Practice
+2019-07-12 15:50 UTC | Qualifying
 2019-07-13 08:25 UTC | Feature Race | Winner: Jüri Vips | Team: Hitech Grand Prix
 2019-07-14 07:35 UTC | Sprint
 
 Round 5 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2019-08-02 TBD | Practice
-2019-08-02 TBD | Qualifying
+2019-08-02 07:35 UTC | Practice
+2019-08-03 07:00 UTC | Qualifying
 2019-08-03 14:45 UTC | Feature Race | Winner: Christian Lundgaard | Team: ART Grand Prix
 2019-08-04 08:00 UTC | Sprint
 
 Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2019-08-30 TBD | Practice
-2019-08-30 TBD | Qualifying
+2019-08-30 07:35 UTC | Practice
+2019-08-30 15:50 UTC | Qualifying
 2019-08-31 08:35 UTC | Feature Race | Winner: Pedro Piquet | Team: Trident
 2019-09-01 09:00 UTC | Sprint
 
 Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2019-09-06 TBD | Practice
-2019-09-06 TBD | Qualifying
+2019-09-06 07:35 UTC | Practice
+2019-09-06 15:50 UTC | Qualifying
 2019-09-07 08:30 UTC | Feature Race | Winner: Robert Shwartzman | Team: Prema Racing
 2019-09-08 07:30 UTC | Sprint
 
 Round 8 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
-2019-09-27 TBD | Practice
-2019-09-27 TBD | Qualifying
+2019-09-27 05:20 UTC | Practice
+2019-09-27 10:00 UTC | Qualifying
 2019-09-28 14:20 UTC | Feature Race | Winner: Marcus Armstrong | Team: Prema Racing
 2019-09-29 06:25 UTC | Sprint

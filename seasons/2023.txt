@@ -11,55 +11,55 @@
 # Note: 2022-2023 format: Practice and Qualifying on Friday, Sprint on Saturday, Feature Race on Sunday; Monaco ran Practice on Thursday and Qualifying (split groups) on Friday. The non-championship Macau round is excluded.
 
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
-2023-03-03 TBD | Practice
-2023-03-03 TBD | Qualifying
+2023-03-03 07:55 UTC | Practice
+2023-03-03 13:00 UTC | Qualifying
 2023-03-04 09:15 UTC | Sprint
 2023-03-05 08:50 UTC | Feature Race | Winner: Gabriel Bortoleto | Team: Trident
 
 Round 2 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
-2023-03-31 TBD | Practice
-2023-03-31 TBD | Qualifying
+2023-03-30 21:50 UTC | Practice
+2023-03-31 03:00 UTC | Qualifying
 2023-04-01 23:45 UTC | Sprint
 2023-04-02 23:05 UTC | Feature Race | Winner: Gabriel Bortoleto | Team: Trident
 
 Round 3 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
-2023-05-25 TBD | Practice
-2023-05-26 TBD | Qualifying
+2023-05-25 11:30 UTC | Practice
+2023-05-26 09:10 UTC | Qualifying
 2023-05-27 09:00 UTC | Sprint
 2023-05-28 06:00 UTC | Feature Race | Winner: Gabriele Minì | Team: Hitech Pulse-Eight
 
 Round 4 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2023-06-02 TBD | Practice
-2023-06-02 TBD | Qualifying
+2023-06-02 07:55 UTC | Practice
+2023-06-02 13:00 UTC | Qualifying
 2023-06-03 08:30 UTC | Sprint
 2023-06-04 07:55 UTC | Feature Race | Winner: Pepe Martí | Team: Campos Racing
 
 Round 5 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2023-06-30 TBD | Practice
-2023-06-30 TBD | Qualifying
+2023-06-30 07:55 UTC | Practice
+2023-06-30 13:00 UTC | Qualifying
 2023-07-01 08:00 UTC | Sprint
 2023-07-02 06:25 UTC | Feature Race | Winner: Zak O'Sullivan | Team: Prema Racing
 
 Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2023-07-07 TBD | Practice
-2023-07-07 TBD | Qualifying
+2023-07-07 07:45 UTC | Practice
+2023-07-07 13:10 UTC | Qualifying
 2023-07-08 08:20 UTC | Sprint
 2023-07-09 07:20 UTC | Feature Race | Winner: Oliver Goethe | Team: Trident
 
 Round 7 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2023-07-21 TBD | Practice
-2023-07-21 TBD | Qualifying
+2023-07-21 07:55 UTC | Practice
+2023-07-21 13:05 UTC | Qualifying
 2023-07-22 07:50 UTC | Sprint
 2023-07-23 06:25 UTC | Feature Race | Winner: Zak O'Sullivan | Team: Prema Racing
 
 Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2023-07-28 TBD | Practice
-2023-07-28 TBD | Qualifying
+2023-07-28 07:55 UTC | Practice
+2023-07-28 13:00 UTC | Qualifying
 2023-07-29 08:00 UTC | Sprint
 2023-07-30 06:30 UTC | Feature Race | Winner: Taylor Barnard | Team: Jenzer Motorsport
 
 Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2023-09-01 TBD | Practice
-2023-09-01 TBD | Qualifying
+2023-09-01 07:40 UTC | Practice
+2023-09-01 13:05 UTC | Qualifying
 2023-09-02 07:25 UTC | Sprint
 2023-09-03 06:15 UTC | Feature Race | Winner: Jonny Edgar | Team: MP Motorsport

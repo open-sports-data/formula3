@@ -13,55 +13,55 @@
 # Note: Bahrain (round 8) supported the 6 Hours of Bahrain: practice Thursday, qualifying and Feature race Friday, Sprint Saturday.
 
 Round 1 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2015-05-08 TBD | Practice
-2015-05-09 TBD | Qualifying
+2015-05-08 15:50 UTC | Practice
+2015-05-09 07:45 UTC | Qualifying
 2015-05-09 15:20 UTC | Feature Race | Winner: Esteban Ocon | Team: ART Grand Prix
 2015-05-10 07:25 UTC | Sprint
 
 Round 2 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2015-06-19 TBD | Practice
-2015-06-20 TBD | Qualifying
+2015-06-19 15:50 UTC | Practice
+2015-06-20 07:45 UTC | Qualifying
 2015-06-20 15:20 UTC | Feature Race | Winner: Luca Ghiotto | Team: Trident
 2015-06-21 07:25 UTC | Sprint
 
 Round 3 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2015-07-03 TBD | Practice
-2015-07-04 TBD | Qualifying
+2015-07-03 16:50 UTC | Practice
+2015-07-04 07:45 UTC | Qualifying
 2015-07-04 15:20 UTC | Feature Race | Winner: Marvin Kirchhöfer | Team: ART Grand Prix
 2015-07-05 07:25 UTC | Sprint
 
 Round 4 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2015-07-24 TBD | Practice
-2015-07-25 TBD | Qualifying
+2015-07-24 15:50 UTC | Practice
+2015-07-25 07:45 UTC | Qualifying
 2015-07-25 15:20 UTC | Feature Race | Winner: Luca Ghiotto | Team: Trident
 2015-07-26 07:25 UTC | Sprint
 
 Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2015-08-21 TBD | Practice
-2015-08-22 TBD | Qualifying
+2015-08-21 15:50 UTC | Practice
+2015-08-22 07:45 UTC | Qualifying
 2015-08-22 15:20 UTC | Feature Race | Winner: Emil Bernstorff | Team: Arden International
 2015-08-23 07:25 UTC | Sprint
 
 Round 6 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2015-09-04 TBD | Practice
-2015-09-05 TBD | Qualifying
+2015-09-04 15:50 UTC | Practice
+2015-09-05 07:45 UTC | Qualifying
 2015-09-05 15:15 UTC | Feature Race | Winner: Emil Bernstorff | Team: Arden International
 2015-09-06 07:25 UTC | Sprint
 
 Round 7 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
-2015-10-09 TBD | Practice
-2015-10-10 TBD | Qualifying
+2015-10-09 14:00 UTC | Practice
+2015-10-10 06:30 UTC | Qualifying
 2015-10-11 06:00 UTC | Feature Race | Winner: Luca Ghiotto | Team: Trident
 2015-10-11 08:30 UTC | Sprint
 
 Round 8 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
-2015-11-19 TBD | Practice
-2015-11-20 TBD | Qualifying
+2015-11-19 06:35 UTC | Practice
+2015-11-19 09:40 UTC | Qualifying
 2015-11-20 10:20 UTC | Feature Race | Winner: Marvin Kirchhöfer | Team: ART Grand Prix
 2015-11-21 06:00 UTC | Sprint
 
 Round 9 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes | Country: AE | Official: Abu Dhabi Grand Prix
 2015-11-27 TBD | Practice
-2015-11-28 TBD | Qualifying
+2015-11-27 11:10 UTC | Qualifying
 2015-11-28 08:25 UTC | Feature Race | Winner: Marvin Kirchhöfer | Team: ART Grand Prix
 2015-11-29 09:00 UTC | Sprint

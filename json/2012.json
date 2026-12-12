@@ -14,13 +14,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2012-05-11",
-          "time": null
+          "time": "06:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-05-12",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -57,13 +57,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2012-05-24",
-          "time": null
+          "time": "16:15"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-05-25",
-          "time": null
+          "time": "05:40"
         },
         {
           "session": "RACE",
@@ -100,13 +100,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2012-06-22",
-          "time": null
+          "time": "06:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-06-23",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -149,7 +149,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-07-07",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -186,13 +186,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2012-07-20",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-07-21",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -229,13 +229,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2012-07-27",
-          "time": null
+          "time": "06:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-07-28",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -278,7 +278,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-09-01",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -321,7 +321,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2012-09-08",
-          "time": null
+          "time": "07:00"
         },
         {
           "session": "RACE",

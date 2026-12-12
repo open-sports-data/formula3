@@ -12,49 +12,49 @@
 # Note: Monaco (round 2) ran Thursday-Saturday: Practice Thursday, Qualifying and Feature Race Friday, Sprint Saturday.
 
 Round 1 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2012-05-11 TBD | Practice
-2012-05-12 TBD | Qualifying
+2012-05-11 06:30 UTC | Practice
+2012-05-12 07:45 UTC | Qualifying
 2012-05-12 15:20 UTC | Feature Race | Winner: Mitch Evans | Team: MW Arden
 2012-05-13 07:25 UTC | Sprint
 
 Round 2 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
-2012-05-24 TBD | Practice
-2012-05-25 TBD | Qualifying
+2012-05-24 16:15 UTC | Practice
+2012-05-25 05:40 UTC | Qualifying
 2012-05-25 10:30 UTC | Feature Race | Winner: Aaro Vainio | Team: Lotus GP
 2012-05-26 15:55 UTC | Sprint
 
 Round 3 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: yes | Country: ES | Official: European Grand Prix
-2012-06-22 TBD | Practice
-2012-06-23 TBD | Qualifying
+2012-06-22 06:30 UTC | Practice
+2012-06-23 07:45 UTC | Qualifying
 2012-06-23 15:20 UTC | Feature Race | Winner: Mitch Evans | Team: MW Arden
 2012-06-24 07:25 UTC | Sprint
 
 Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
 2012-07-06 TBD | Practice
-2012-07-07 TBD | Qualifying
+2012-07-07 07:45 UTC | Qualifying
 2012-07-07 15:20 UTC | Feature Race | Winner: António Félix da Costa | Team: Carlin
 2012-07-08 07:30 UTC | Sprint
 
 Round 5 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: yes | Country: DE | Official: German Grand Prix
-2012-07-20 TBD | Practice
-2012-07-21 TBD | Qualifying
+2012-07-20 15:50 UTC | Practice
+2012-07-21 07:45 UTC | Qualifying
 2012-07-21 15:20 UTC | Feature Race | Winner: Patric Niederhauser | Team: Jenzer Motorsport
 2012-07-22 07:25 UTC | Sprint
 
 Round 6 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2012-07-27 TBD | Practice
-2012-07-28 TBD | Qualifying
+2012-07-27 06:30 UTC | Practice
+2012-07-28 07:45 UTC | Qualifying
 2012-07-28 15:20 UTC | Feature Race | Winner: António Félix da Costa | Team: Carlin
 2012-07-29 07:25 UTC | Sprint
 
 Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2012-08-31 TBD | Practice
-2012-09-01 TBD | Qualifying
+2012-09-01 07:45 UTC | Qualifying
 2012-09-01 15:20 UTC | Feature Race | Winner: Daniel Abt | Team: Lotus GP
 2012-09-02 07:25 UTC | Sprint
 
 Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2012-09-07 TBD | Practice
-2012-09-08 TBD | Qualifying
+2012-09-08 07:00 UTC | Qualifying
 2012-09-08 15:20 UTC | Feature Race | Winner: Daniel Abt | Team: Lotus GP
 2012-09-09 07:00 UTC | Sprint

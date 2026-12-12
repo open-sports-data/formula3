@@ -14,13 +14,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-05-08",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-05-09",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -57,13 +57,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-06-19",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-06-20",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -100,13 +100,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-07-03",
-          "time": null
+          "time": "16:50"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-07-04",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -143,13 +143,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-07-24",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-07-25",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -186,13 +186,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-08-21",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-08-22",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -229,13 +229,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-09-04",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-09-05",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -272,13 +272,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-10-09",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-10-10",
-          "time": null
+          "time": "06:30"
         },
         {
           "session": "RACE",
@@ -315,13 +315,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2015-11-19",
-          "time": null
+          "time": "06:35"
         },
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2015-11-20",
-          "time": null
+          "date": "2015-11-19",
+          "time": "09:40"
         },
         {
           "session": "RACE",
@@ -363,8 +363,8 @@
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2015-11-28",
-          "time": null
+          "date": "2015-11-27",
+          "time": "11:10"
         },
         {
           "session": "RACE",

@@ -14,13 +14,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2011-05-06",
-          "time": null
+          "time": "05:45"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-05-07",
-          "time": null
+          "time": "06:45"
         },
         {
           "session": "RACE",
@@ -63,7 +63,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-05-21",
-          "time": null
+          "time": "06:45"
         },
         {
           "session": "RACE",
@@ -143,13 +143,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2011-07-08",
-          "time": null
+          "time": "10:45"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-07-09",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -235,7 +235,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-07-30",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -272,13 +272,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2011-08-26",
-          "time": null
+          "time": "06:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-08-27",
-          "time": null
+          "time": "07:45"
         },
         {
           "session": "RACE",
@@ -321,7 +321,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-09-10",
-          "time": null
+          "time": "06:45"
         },
         {
           "session": "RACE",

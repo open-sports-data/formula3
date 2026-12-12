@@ -12,38 +12,38 @@
 # Note: the provisional Portimão round (19-20 June, supporting GP2) was cancelled before the season and is not included.
 
 Round 1 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2010-05-07 TBD | Practice
-2010-05-08 TBD | Qualifying
+2010-05-07 14:50 UTC | Practice
+2010-05-08 06:45 UTC | Qualifying
 2010-05-08 15:20 UTC | Feature Race | Winner: Pål Varhaug | Team: Jenzer Motorsport
 2010-05-09 07:25 UTC | Sprint
 
 Round 2 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
-2010-05-28 TBD | Practice
-2010-05-29 TBD | Qualifying
+2010-05-28 14:00 UTC | Practice
+2010-05-29 06:45 UTC | Qualifying
 2010-05-29 14:20 UTC | Feature Race | Winner: Esteban Gutiérrez | Team: ART Grand Prix
 2010-05-30 07:25 UTC | Sprint
 
 Round 3 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: yes | Country: ES | Official: European Grand Prix
-2010-06-25 TBD | Practice
-2010-06-26 TBD | Qualifying
+2010-06-25 14:50 UTC | Practice
+2010-06-26 06:45 UTC | Qualifying
 2010-06-26 15:20 UTC | Feature Race | Winner: Esteban Gutiérrez | Team: ART Grand Prix
 2010-06-27 07:25 UTC | Sprint
 
 Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2010-07-09 TBD | Practice
-2010-07-10 TBD | Qualifying
+2010-07-09 15:50 UTC | Practice
+2010-07-10 07:45 UTC | Qualifying
 2010-07-10 15:20 UTC | Feature Race | Winner: Esteban Gutiérrez | Team: ART Grand Prix
 2010-07-11 07:30 UTC | Sprint
 
 Round 5 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: yes | Country: DE | Official: German Grand Prix
-2010-07-23 TBD | Practice
-2010-07-24 TBD | Qualifying
+2010-07-23 14:50 UTC | Practice
+2010-07-24 06:45 UTC | Qualifying
 2010-07-24 15:20 UTC | Feature Race | Winner: Robert Wickens | Team: Status Grand Prix
 2010-07-25 07:25 UTC | Sprint
 
 Round 6 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2010-07-30 TBD | Practice
-2010-07-31 TBD | Qualifying
+2010-07-30 14:50 UTC | Practice
+2010-07-31 06:45 UTC | Qualifying
 2010-07-31 TBD | Feature Race | Winner: Nico Müller | Team: Jenzer Motorsport
 2010-08-01 TBD | Sprint
 
@@ -54,7 +54,7 @@ Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint:
 2010-08-29 TBD | Sprint
 
 Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
-2010-09-10 TBD | Practice
-2010-09-11 TBD | Qualifying
+2010-09-10 14:50 UTC | Practice
+2010-09-11 06:45 UTC | Qualifying
 2010-09-11 TBD | Feature Race | Winner: Esteban Gutiérrez | Team: ART Grand Prix
 2010-09-12 TBD | Sprint

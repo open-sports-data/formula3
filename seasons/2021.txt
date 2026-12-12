@@ -11,49 +11,49 @@
 # Note: 2021 used a three-race format: Practice and Qualifying on Friday, Sprint 1 and Sprint 2 on Saturday, Feature Race on Sunday. Sochi Sprint 2 was cancelled due to adverse weather and has no line.
 
 Round 1 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
-2021-05-07 TBD | Practice
-2021-05-07 TBD | Qualifying
+2021-05-07 08:05 UTC | Practice
+2021-05-07 11:35 UTC | Qualifying
 2021-05-08 08:35 UTC | Sprint 1
 2021-05-08 14:45 UTC | Sprint 2
 2021-05-09 10:05 UTC | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
 
 Round 2 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: yes | Country: FR | Official: French Grand Prix
-2021-06-18 TBD | Practice
-2021-06-18 TBD | Qualifying
+2021-06-18 08:05 UTC | Practice
+2021-06-18 11:50 UTC | Qualifying
 2021-06-19 08:10 UTC | Sprint 1
 2021-06-19 14:40 UTC | Sprint 2
 2021-06-20 09:40 UTC | Feature Race | Winner: Jack Doohan | Team: Trident
 
 Round 3 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
-2021-07-02 TBD | Practice
-2021-07-02 TBD | Qualifying
+2021-07-02 07:30 UTC | Practice
+2021-07-02 11:50 UTC | Qualifying
 2021-07-03 08:35 UTC | Sprint 1
 2021-07-03 15:30 UTC | Sprint 2
 2021-07-04 08:15 UTC | Feature Race | Winner: Frederik Vesti | Team: ART Grand Prix
 
 Round 4 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
-2021-07-30 TBD | Practice
-2021-07-30 TBD | Qualifying
+2021-07-30 08:05 UTC | Practice
+2021-07-30 11:50 UTC | Qualifying
 2021-07-31 08:35 UTC | Sprint 1
 2021-07-31 15:55 UTC | Sprint 2
 2021-08-01 08:45 UTC | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
 
 Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2021-08-27 TBD | Practice
-2021-08-27 TBD | Qualifying
+2021-08-27 08:05 UTC | Practice
+2021-08-27 11:55 UTC | Qualifying
 2021-08-28 08:55 UTC | Sprint 1
 2021-08-28 16:50 UTC | Sprint 2
 2021-08-29 08:40 UTC | Feature Race | Winner: Jack Doohan | Team: Trident
 
 Round 6 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: yes | Country: NL | Official: Dutch Grand Prix
-2021-09-03 TBD | Practice
-2021-09-03 TBD | Qualifying
-2021-09-24 08:35 UTC | Sprint 1
+2021-09-03 08:05 UTC | Practice
+2021-09-03 11:50 UTC | Qualifying
+2021-09-04 08:35 UTC | Sprint 1
 2021-09-04 15:50 UTC | Sprint 2
 2021-09-05 08:40 UTC | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
 
 Round 7 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
-2021-09-24 TBD | Practice
-2021-09-24 TBD | Qualifying
+2021-09-24 05:55 UTC | Practice
+2021-09-24 10:00 UTC | Qualifying
 2021-09-24 13:20 UTC | Sprint 1
 2021-09-26 05:55 UTC | Feature Race | Winner: Jack Doohan | Team: Trident

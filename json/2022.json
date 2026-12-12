@@ -14,13 +14,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-03-18",
-          "time": null
+          "time": "08:25"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-03-18",
-          "time": null
+          "time": "13:25"
         },
         {
           "session": "SPRINT",
@@ -57,13 +57,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-04-22",
-          "time": null
+          "time": "07:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-04-22",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "SPRINT",
@@ -100,13 +100,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-05-20",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-05-20",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "SPRINT",
@@ -143,13 +143,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-07-01",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-07-01",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "SPRINT",
@@ -186,13 +186,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-07-08",
-          "time": null
+          "time": "07:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-07-08",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "SPRINT",
@@ -229,13 +229,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-07-29",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-07-29",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "SPRINT",
@@ -272,13 +272,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-08-26",
-          "time": null
+          "time": "08:25"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-08-26",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "SPRINT",
@@ -315,13 +315,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-09-02",
-          "time": null
+          "time": "06:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-09-02",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "SPRINT",
@@ -358,13 +358,13 @@
           "session": "P",
           "display": "Practice",
           "date": "2022-09-09",
-          "time": null
+          "time": "07:15"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2022-09-09",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "SPRINT",

@@ -12,14 +12,14 @@
 # Note: a prospective Monaco round was dropped before the season (lack of paddock space) and is not included.
 
 Round 1 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: yes | Country: TR | Official: Turkish Grand Prix
-2011-05-06 TBD | Practice
-2011-05-07 TBD | Qualifying
+2011-05-06 05:45 UTC | Practice
+2011-05-07 06:45 UTC | Qualifying
 2011-05-07 14:20 UTC | Feature Race | Winner: Nigel Melker | Team: RSC Mücke Motorsport
 2011-05-08 07:25 UTC | Sprint
 
 Round 2 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2011-05-20 TBD | Practice
-2011-05-21 TBD | Qualifying
+2011-05-21 06:45 UTC | Qualifying
 2011-05-21 15:20 UTC | Feature Race | Winner: Mitch Evans | Team: MW Arden
 2011-05-22 07:25 UTC | Sprint
 
@@ -30,8 +30,8 @@ Round 3 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: yes
 2011-06-26 07:25 UTC | Sprint
 
 Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
-2011-07-08 TBD | Practice
-2011-07-09 TBD | Qualifying
+2011-07-08 10:45 UTC | Practice
+2011-07-09 07:45 UTC | Qualifying
 2011-07-09 15:20 UTC | Feature Race | Winner: Nico Müller | Team: Jenzer Motorsport
 2011-07-10 07:20 UTC | Sprint
 
@@ -43,18 +43,18 @@ Round 5 | German Grand Prix | Nürburgring | Nürburg | Sprint: yes | Country: D
 
 Round 6 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2011-07-29 TBD | Practice
-2011-07-30 TBD | Qualifying
+2011-07-30 07:45 UTC | Qualifying
 2011-07-30 15:20 UTC | Feature Race | Winner: Valtteri Bottas | Team: Lotus ART
 2011-07-31 06:30 UTC | Sprint
 
 Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
-2011-08-26 TBD | Practice
-2011-08-27 TBD | Qualifying
+2011-08-26 06:30 UTC | Practice
+2011-08-27 07:45 UTC | Qualifying
 2011-08-27 15:20 UTC | Feature Race | Winner: Valtteri Bottas | Team: Lotus ART
 2011-08-28 06:30 UTC | Sprint
 
 Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2011-09-09 TBD | Practice
-2011-09-10 TBD | Qualifying
+2011-09-10 06:45 UTC | Qualifying
 2011-09-10 15:20 UTC | Feature Race | Winner: Valtteri Bottas | Team: Lotus ART
 2011-09-11 06:30 UTC | Sprint
