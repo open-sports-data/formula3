@@ -1,0 +1,39 @@
+name: Build JSON
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "seasons/**"
+      - "tools/txt2json.py"
+      - ".github/workflows/build-json.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-json
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Regenerate JSON from txt sources
+        run: python3 tools/txt2json.py
+      - name: Commit regenerated JSON
+        run: |
+          if [ -n "$(git status --porcelain json/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add json/
+            git commit -m "Regenerate JSON from txt sources"
+            git push
+          else
+            echo "JSON already up to date."
+        fi
