@@ -36,4 +36,4 @@ jobs:
             git push
           else
             echo "JSON already up to date."
-        fi
+            fi
