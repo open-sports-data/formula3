@@ -26,7 +26,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-05-07",
-          "time": null,
+          "time": "14:20",
           "result": {
             "winner": "Nigel Melker",
             "team": "RSC Mücke Motorsport"
@@ -36,7 +36,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-05-08",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -69,7 +69,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-05-21",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Mitch Evans",
             "team": "MW Arden"
@@ -79,7 +79,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-05-22",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -112,7 +112,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-06-25",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Adrian Quaife-Hobbs",
             "team": "Marussia Manor Racing"
@@ -122,7 +122,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-06-26",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -155,7 +155,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-07-09",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Nico Müller",
             "team": "Jenzer Motorsport"
@@ -165,7 +165,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-07-10",
-          "time": null
+          "time": "07:20"
         }
       ],
       "result": {
@@ -198,7 +198,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-07-23",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Rio Haryanto",
             "team": "Marussia Manor Racing"
@@ -208,7 +208,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-07-24",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -241,7 +241,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-07-30",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Valtteri Bottas",
             "team": "Lotus ART"
@@ -251,7 +251,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-07-31",
-          "time": null
+          "time": "06:30"
         }
       ],
       "result": {
@@ -284,7 +284,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-08-27",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Valtteri Bottas",
             "team": "Lotus ART"
@@ -294,7 +294,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-08-28",
-          "time": null
+          "time": "06:30"
         }
       ],
       "result": {
@@ -327,7 +327,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2011-09-10",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Valtteri Bottas",
             "team": "Lotus ART"
@@ -337,7 +337,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2011-09-11",
-          "time": null
+          "time": "06:30"
         }
       ],
       "result": {

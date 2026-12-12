@@ -12,8 +12,13 @@ Universal** (see `LICENSE`).
 
 ## Primary source: Wikipedia (CC BY-SA 4.0)
 
-Everything was compiled from the English Wikipedia, and nowhere
-else: season articles (`2010 GP3 Series` … `2018 GP3 Series`,
+Everything was compiled from Wikipedia, and nowhere else.
+Race start times 2010-2026 come from the Italian Wikipedia
+season calendar tables ("Ora locale", circuit-local time,
+converted to UTC; 2026 rounds 2-9 are scheduled times, the
+only Wikipedia times for those rounds; one 2026 practice time
+from the Japanese round article). The rest is from the English
+Wikipedia: season articles (`2010 GP3 Series` … `2018 GP3 Series`,
 `2019 FIA Formula 3 Championship` … `2027 …`) for calendars,
 summaries, entries and standings matrices, and round articles for
 full classifications, fastest laps, standings after each race and
@@ -22,7 +27,7 @@ time (UTC±N)"), converted to UTC.
 
 Attribution, as required by CC BY-SA 4.0: *"Formula 3 / GP3 Series
 calendars, results and session times compiled from Wikipedia
-(en.wikipedia.org), licensed under CC BY-SA 4.0."*
+(en.wikipedia.org, it.wikipedia.org, ja.wikipedia.org), licensed under CC BY-SA 4.0."*
 
 No FIA / fiaformula3.com page, Ergast/Jolpica, or any aggregator
 was used. The era compilers and cached wikitext are kept with the

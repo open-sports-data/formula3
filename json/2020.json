@@ -26,7 +26,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-07-04",
-          "time": null,
+          "time": "08:25",
           "result": {
             "winner": "Oscar Piastri",
             "team": "Prema Racing"
@@ -36,7 +36,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-07-05",
-          "time": null
+          "time": "07:45"
         }
       ],
       "result": {
@@ -69,7 +69,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-07-11",
-          "time": null,
+          "time": "08:25",
           "result": {
             "winner": "Frederik Vesti",
             "team": "Prema Racing"
@@ -79,7 +79,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-07-12",
-          "time": null
+          "time": "07:45"
         }
       ],
       "result": {
@@ -112,7 +112,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-07-18",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Théo Pourchaire",
             "team": "ART Grand Prix"
@@ -122,7 +122,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-07-19",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -155,7 +155,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-08-01",
-          "time": null,
+          "time": "17:20",
           "result": {
             "winner": "Liam Lawson",
             "team": "Hitech Grand Prix"
@@ -165,7 +165,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-08-02",
-          "time": null
+          "time": "09:25"
         }
       ],
       "result": {
@@ -198,7 +198,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-08-08",
-          "time": null,
+          "time": "17:20",
           "result": {
             "winner": "Logan Sargeant",
             "team": "Prema Racing"
@@ -208,7 +208,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-08-09",
-          "time": null
+          "time": "09:25"
         }
       ],
       "result": {
@@ -241,7 +241,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-08-15",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Jake Hughes",
             "team": "HWA Racelab"
@@ -251,7 +251,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-08-16",
-          "time": null
+          "time": "07:50"
         }
       ],
       "result": {
@@ -284,7 +284,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-08-29",
-          "time": null,
+          "time": "07:50",
           "result": {
             "winner": "Lirim Zendeli",
             "team": "Trident"
@@ -294,7 +294,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-08-30",
-          "time": null
+          "time": "07:50"
         }
       ],
       "result": {
@@ -327,7 +327,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-09-05",
-          "time": null,
+          "time": "08:20",
           "result": {
             "winner": "Frederik Vesti",
             "team": "Prema Racing"
@@ -337,7 +337,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-09-06",
-          "time": null
+          "time": "07:50"
         }
       ],
       "result": {
@@ -370,7 +370,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2020-09-12",
-          "time": null,
+          "time": "08:20",
           "result": {
             "winner": "Frederik Vesti",
             "team": "Prema Racing"
@@ -380,7 +380,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2020-09-13",
-          "time": null
+          "time": "07:50"
         }
       ],
       "result": {

@@ -1,6 +1,6 @@
 # 2027 FIA Formula 3 Championship
 # License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
-# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); race start times from the Italian Wikipedia season calendar tables (Ora locale) and session times from round articles where stated.
 # Coverage: calendar dates only; all session times TBD (not published yet).
 # Format:
 #   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>

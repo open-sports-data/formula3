@@ -26,7 +26,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-05-10",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Alex Lynn",
             "team": "Carlin"
@@ -36,7 +36,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-05-11",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -69,7 +69,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-06-21",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Alex Lynn",
             "team": "Carlin"
@@ -79,7 +79,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-06-22",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -112,7 +112,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-07-05",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Jimmy Eriksson",
             "team": "Koiranen GP"
@@ -122,7 +122,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-07-06",
-          "time": null
+          "time": "07:10"
         }
       ],
       "result": {
@@ -155,7 +155,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-07-19",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Marvin Kirchhöfer",
             "team": "ART Grand Prix"
@@ -165,7 +165,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-07-20",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -198,7 +198,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-07-26",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Richie Stanaway",
             "team": "Status Grand Prix"
@@ -208,7 +208,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-07-27",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -241,7 +241,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-08-23",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Dean Stoneman",
             "team": "Marussia Manor Racing"
@@ -251,7 +251,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-08-24",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -284,7 +284,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-09-06",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Jimmy Eriksson",
             "team": "Koiranen GP"
@@ -294,7 +294,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-09-07",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -327,7 +327,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-10-11",
-          "time": null,
+          "time": "09:40",
           "result": {
             "winner": "Dean Stoneman",
             "team": "Koiranen GP"
@@ -337,7 +337,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-10-12",
-          "time": null
+          "time": "07:00"
         }
       ],
       "result": {
@@ -370,7 +370,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2014-11-22",
-          "time": null,
+          "time": "08:05",
           "result": {
             "winner": "Dean Stoneman",
             "team": "Koiranen GP"
@@ -380,7 +380,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2014-11-23",
-          "time": null
+          "time": "09:00"
         }
       ],
       "result": {

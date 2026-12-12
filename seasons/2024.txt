@@ -1,7 +1,7 @@
 # 2024 FIA Formula 3 Championship
 # License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
-# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
-# Coverage: finished rounds with Feature race winners and teams; session times where stated in the round articles, otherwise TBD.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); race start times from the Italian Wikipedia season calendar tables (Ora locale) and session times from round articles where stated.
+# Coverage: finished rounds with Feature race winners and teams; race times stated in the Italian Wikipedia calendar tables; Practice/Qualifying times generally unpublished (TBD).
 # Format:
 #   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)

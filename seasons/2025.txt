@@ -1,7 +1,7 @@
 # 2025 FIA Formula 3 Championship
 # License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
-# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
-# Coverage: finished rounds with Feature race winners and teams; session times where stated in the round articles, otherwise TBD.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); race start times from the Italian Wikipedia season calendar tables (Ora locale) and session times from round articles where stated.
+# Coverage: finished rounds with Feature race winners and teams; race times stated in the Italian Wikipedia calendar tables; Practice/Qualifying times generally unpublished (TBD).
 # Format:
 #   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
@@ -19,14 +19,14 @@ Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes 
 Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
 2025-04-11 TBD | Practice
 2025-04-11 TBD | Qualifying
-2025-04-12 TBD | Sprint
-2025-04-13 TBD | Feature Race | Winner: Rafael Câmara | Team: Trident
+2025-04-12 10:15 UTC | Sprint
+2025-04-13 09:55 UTC | Feature Race | Winner: Rafael Câmara | Team: Trident
 
 Round 3 | Emilia Romagna Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: yes | Country: IT | Official: Emilia Romagna Grand Prix
 2025-05-16 TBD | Practice
 2025-05-16 TBD | Qualifying
-2025-05-17 TBD | Sprint
-2025-05-18 TBD | Feature Race | Winner: Santiago Ramos | Team: Van Amersfoort Racing
+2025-05-17 08:05 UTC | Sprint
+2025-05-18 06:30 UTC | Feature Race | Winner: Santiago Ramos | Team: Van Amersfoort Racing
 
 Round 4 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
 2025-05-22 TBD | Practice

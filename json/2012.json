@@ -26,7 +26,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-05-12",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Mitch Evans",
             "team": "MW Arden"
@@ -36,7 +36,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-05-13",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -69,7 +69,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-05-25",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Aaro Vainio",
             "team": "Lotus GP"
@@ -79,7 +79,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-05-26",
-          "time": null
+          "time": "15:55"
         }
       ],
       "result": {
@@ -112,7 +112,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-06-23",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Mitch Evans",
             "team": "MW Arden"
@@ -122,7 +122,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-06-24",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -155,7 +155,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-07-07",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "António Félix da Costa",
             "team": "Carlin"
@@ -165,7 +165,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-07-08",
-          "time": null
+          "time": "07:30"
         }
       ],
       "result": {
@@ -198,7 +198,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-07-21",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Patric Niederhauser",
             "team": "Jenzer Motorsport"
@@ -208,7 +208,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-07-22",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -241,7 +241,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-07-28",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "António Félix da Costa",
             "team": "Carlin"
@@ -251,7 +251,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-07-29",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -284,7 +284,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-09-01",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Daniel Abt",
             "team": "Lotus GP"
@@ -294,7 +294,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-09-02",
-          "time": null
+          "time": "07:25"
         }
       ],
       "result": {
@@ -327,7 +327,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2012-09-08",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Daniel Abt",
             "team": "Lotus GP"
@@ -337,7 +337,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2012-09-09",
-          "time": null
+          "time": "07:00"
         }
       ],
       "result": {

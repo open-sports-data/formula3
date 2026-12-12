@@ -14,7 +14,7 @@
           "session": "P",
           "display": "Practice",
           "date": "2026-03-06",
-          "time": null
+          "time": "21:50"
         },
         {
           "session": "Q",
@@ -69,13 +69,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-06-06",
-          "time": null
+          "time": "08:45"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-06-07",
-          "time": null,
+          "time": "05:45",
           "result": {
             "winner": "Brando Badoer",
             "team": "Rodin Motorsport"
@@ -112,13 +112,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-06-13",
-          "time": null
+          "time": "08:05"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-06-14",
-          "time": null,
+          "time": "06:35",
           "result": {
             "winner": "Théophile Naël",
             "team": "Campos Racing"
@@ -155,13 +155,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-06-27",
-          "time": null
+          "time": "08:05"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-06-28",
-          "time": null,
+          "time": "06:40",
           "result": {
             "winner": "Noah Strømsted",
             "team": "Trident"
@@ -198,13 +198,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-07-04",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-07-05",
-          "time": null,
+          "time": "07:25",
           "result": {
             "winner": "Maciej Gładysz",
             "team": "ART Grand Prix"
@@ -241,13 +241,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-07-18",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-07-19",
-          "time": null,
+          "time": "06:30",
           "result": {
             "winner": "Ernesto Rivera",
             "team": "Campos Racing"
@@ -284,13 +284,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-07-25",
-          "time": null
+          "time": "08:05"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-07-26",
-          "time": null,
+          "time": "06:40",
           "result": {
             "winner": "Freddie Slater",
             "team": "Trident"
@@ -327,13 +327,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-09-05",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2026-09-06",
-          "time": null,
+          "time": "06:15",
           "result": {
             "winner": "Nicola Lacorte",
             "team": "DAMS Lucas Oil"
@@ -376,13 +376,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2026-09-12",
-          "time": null
+          "time": "09:05"
         },
         {
           "session": "FEATURE1",
           "display": "Feature Race 1",
           "date": "2026-09-12",
-          "time": null,
+          "time": "16:00",
           "result": {
             "winner": "Pedro Clerot",
             "team": "Rodin Motorsport"
@@ -392,7 +392,7 @@
           "session": "FEATURE2",
           "display": "Feature Race 2",
           "date": "2026-09-13",
-          "time": null,
+          "time": "07:45",
           "result": {
             "winner": "Tuukka Taponen",
             "team": "MP Motorsport"

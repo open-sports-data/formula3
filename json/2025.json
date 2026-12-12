@@ -69,13 +69,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2025-04-12",
-          "time": null
+          "time": "10:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2025-04-13",
-          "time": null,
+          "time": "09:55",
           "result": {
             "winner": "Rafael Câmara",
             "team": "Trident"
@@ -112,13 +112,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2025-05-17",
-          "time": null
+          "time": "08:05"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2025-05-18",
-          "time": null,
+          "time": "06:30",
           "result": {
             "winner": "Santiago Ramos",
             "team": "Van Amersfoort Racing"

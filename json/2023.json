@@ -26,13 +26,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-03-04",
-          "time": null
+          "time": "09:15"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-03-05",
-          "time": null,
+          "time": "08:50",
           "result": {
             "winner": "Gabriel Bortoleto",
             "team": "Trident"
@@ -69,13 +69,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-04-01",
-          "time": null
+          "time": "23:45"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-04-02",
-          "time": null,
+          "time": "23:05",
           "result": {
             "winner": "Gabriel Bortoleto",
             "team": "Trident"
@@ -112,13 +112,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-05-27",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-05-28",
-          "time": null,
+          "time": "06:00",
           "result": {
             "winner": "Gabriele Minì",
             "team": "Hitech Pulse-Eight"
@@ -155,13 +155,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-06-03",
-          "time": null
+          "time": "08:30"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-06-04",
-          "time": null,
+          "time": "07:55",
           "result": {
             "winner": "Pepe Martí",
             "team": "Campos Racing"
@@ -198,13 +198,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-07-01",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-07-02",
-          "time": null,
+          "time": "06:25",
           "result": {
             "winner": "Zak O'Sullivan",
             "team": "Prema Racing"
@@ -241,13 +241,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-07-08",
-          "time": null
+          "time": "08:20"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-07-09",
-          "time": null,
+          "time": "07:20",
           "result": {
             "winner": "Oliver Goethe",
             "team": "Trident"
@@ -284,13 +284,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-07-22",
-          "time": null
+          "time": "07:50"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-07-23",
-          "time": null,
+          "time": "06:25",
           "result": {
             "winner": "Zak O'Sullivan",
             "team": "Prema Racing"
@@ -327,13 +327,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-07-29",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-07-30",
-          "time": null,
+          "time": "06:30",
           "result": {
             "winner": "Taylor Barnard",
             "team": "Jenzer Motorsport"
@@ -370,13 +370,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2023-09-02",
-          "time": null
+          "time": "07:25"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2023-09-03",
-          "time": null,
+          "time": "06:15",
           "result": {
             "winner": "Jonny Edgar",
             "team": "MP Motorsport"

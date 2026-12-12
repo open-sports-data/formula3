@@ -26,13 +26,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-03-19",
-          "time": null
+          "time": "09:45"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-03-20",
-          "time": null,
+          "time": "08:45",
           "result": {
             "winner": "Victor Martins",
             "team": "ART Grand Prix"
@@ -69,13 +69,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-04-23",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-04-24",
-          "time": null,
+          "time": "06:50",
           "result": {
             "winner": "Roman Staněk",
             "team": "Trident"
@@ -112,13 +112,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-05-21",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-05-22",
-          "time": null,
+          "time": "08:05",
           "result": {
             "winner": "Victor Martins",
             "team": "ART Grand Prix"
@@ -155,13 +155,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-07-02",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-07-03",
-          "time": null,
+          "time": "07:35",
           "result": {
             "winner": "Arthur Leclerc",
             "team": "Prema Racing"
@@ -198,13 +198,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-07-09",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-07-10",
-          "time": null,
+          "time": "06:35",
           "result": {
             "winner": "Isack Hadjar",
             "team": "Hitech Grand Prix"
@@ -241,13 +241,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-07-30",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-07-31",
-          "time": null,
+          "time": "08:05",
           "result": {
             "winner": "Alexander Smolyar",
             "team": "MP Motorsport"
@@ -284,13 +284,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-08-27",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-08-28",
-          "time": null,
+          "time": "06:35",
           "result": {
             "winner": "Zane Maloney",
             "team": "Trident"
@@ -327,13 +327,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-09-03",
-          "time": null
+          "time": "08:25"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-09-04",
-          "time": null,
+          "time": "06:45",
           "result": {
             "winner": "Zane Maloney",
             "team": "Trident"
@@ -370,13 +370,13 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2022-09-10",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2022-09-11",
-          "time": null,
+          "time": "06:35",
           "result": {
             "winner": "Zane Maloney",
             "team": "Trident"

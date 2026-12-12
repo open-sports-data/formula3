@@ -1,7 +1,7 @@
 # 2021 FIA Formula 3 Championship
 # License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
-# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
-# Coverage: finished rounds with Feature race winners and teams; session times where stated in the round articles, otherwise TBD.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); race start times from the Italian Wikipedia season calendar tables (Ora locale) and session times from round articles where stated.
+# Coverage: finished rounds with Feature race winners and teams; race times stated in the Italian Wikipedia calendar tables; Practice/Qualifying times generally unpublished (TBD).
 # Format:
 #   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
@@ -13,47 +13,47 @@
 Round 1 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
 2021-05-07 TBD | Practice
 2021-05-07 TBD | Qualifying
-2021-05-08 TBD | Sprint 1
-2021-05-08 TBD | Sprint 2
-2021-05-09 TBD | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
+2021-05-08 08:35 UTC | Sprint 1
+2021-05-08 14:45 UTC | Sprint 2
+2021-05-09 10:05 UTC | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
 
 Round 2 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: yes | Country: FR | Official: French Grand Prix
 2021-06-18 TBD | Practice
 2021-06-18 TBD | Qualifying
-2021-06-19 TBD | Sprint 1
-2021-06-19 TBD | Sprint 2
-2021-06-20 TBD | Feature Race | Winner: Jack Doohan | Team: Trident
+2021-06-19 08:10 UTC | Sprint 1
+2021-06-19 14:40 UTC | Sprint 2
+2021-06-20 09:40 UTC | Feature Race | Winner: Jack Doohan | Team: Trident
 
 Round 3 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
 2021-07-02 TBD | Practice
 2021-07-02 TBD | Qualifying
-2021-07-03 TBD | Sprint 1
-2021-07-03 TBD | Sprint 2
-2021-07-04 TBD | Feature Race | Winner: Frederik Vesti | Team: ART Grand Prix
+2021-07-03 08:35 UTC | Sprint 1
+2021-07-03 15:30 UTC | Sprint 2
+2021-07-04 08:15 UTC | Feature Race | Winner: Frederik Vesti | Team: ART Grand Prix
 
 Round 4 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
 2021-07-30 TBD | Practice
 2021-07-30 TBD | Qualifying
-2021-07-31 TBD | Sprint 1
-2021-07-31 TBD | Sprint 2
-2021-08-01 TBD | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
+2021-07-31 08:35 UTC | Sprint 1
+2021-07-31 15:55 UTC | Sprint 2
+2021-08-01 08:45 UTC | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
 
 Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
 2021-08-27 TBD | Practice
 2021-08-27 TBD | Qualifying
-2021-08-28 TBD | Sprint 1
-2021-08-28 TBD | Sprint 2
-2021-08-29 TBD | Feature Race | Winner: Jack Doohan | Team: Trident
+2021-08-28 08:55 UTC | Sprint 1
+2021-08-28 16:50 UTC | Sprint 2
+2021-08-29 08:40 UTC | Feature Race | Winner: Jack Doohan | Team: Trident
 
 Round 6 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: yes | Country: NL | Official: Dutch Grand Prix
 2021-09-03 TBD | Practice
 2021-09-03 TBD | Qualifying
-2021-09-04 TBD | Sprint 1
-2021-09-04 TBD | Sprint 2
-2021-09-05 TBD | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
+2021-09-24 08:35 UTC | Sprint 1
+2021-09-04 15:50 UTC | Sprint 2
+2021-09-05 08:40 UTC | Feature Race | Winner: Dennis Hauger | Team: Prema Racing
 
 Round 7 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: yes | Country: RU | Official: Russian Grand Prix
 2021-09-24 TBD | Practice
 2021-09-24 TBD | Qualifying
-2021-09-25 TBD | Sprint 1
-2021-09-26 TBD | Feature Race | Winner: Jack Doohan | Team: Trident
+2021-09-24 13:20 UTC | Sprint 1
+2021-09-26 05:55 UTC | Feature Race | Winner: Jack Doohan | Team: Trident

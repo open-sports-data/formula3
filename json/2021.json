@@ -26,19 +26,19 @@
           "session": "SPRINT1",
           "display": "Sprint 1",
           "date": "2021-05-08",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "SPRINT2",
           "display": "Sprint 2",
           "date": "2021-05-08",
-          "time": null
+          "time": "14:45"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2021-05-09",
-          "time": null,
+          "time": "10:05",
           "result": {
             "winner": "Dennis Hauger",
             "team": "Prema Racing"
@@ -75,19 +75,19 @@
           "session": "SPRINT1",
           "display": "Sprint 1",
           "date": "2021-06-19",
-          "time": null
+          "time": "08:10"
         },
         {
           "session": "SPRINT2",
           "display": "Sprint 2",
           "date": "2021-06-19",
-          "time": null
+          "time": "14:40"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2021-06-20",
-          "time": null,
+          "time": "09:40",
           "result": {
             "winner": "Jack Doohan",
             "team": "Trident"
@@ -124,19 +124,19 @@
           "session": "SPRINT1",
           "display": "Sprint 1",
           "date": "2021-07-03",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "SPRINT2",
           "display": "Sprint 2",
           "date": "2021-07-03",
-          "time": null
+          "time": "15:30"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2021-07-04",
-          "time": null,
+          "time": "08:15",
           "result": {
             "winner": "Frederik Vesti",
             "team": "ART Grand Prix"
@@ -173,19 +173,19 @@
           "session": "SPRINT1",
           "display": "Sprint 1",
           "date": "2021-07-31",
-          "time": null
+          "time": "08:35"
         },
         {
           "session": "SPRINT2",
           "display": "Sprint 2",
           "date": "2021-07-31",
-          "time": null
+          "time": "15:55"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2021-08-01",
-          "time": null,
+          "time": "08:45",
           "result": {
             "winner": "Dennis Hauger",
             "team": "Prema Racing"
@@ -222,19 +222,19 @@
           "session": "SPRINT1",
           "display": "Sprint 1",
           "date": "2021-08-28",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "SPRINT2",
           "display": "Sprint 2",
           "date": "2021-08-28",
-          "time": null
+          "time": "16:50"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2021-08-29",
-          "time": null,
+          "time": "08:40",
           "result": {
             "winner": "Jack Doohan",
             "team": "Trident"
@@ -270,20 +270,20 @@
         {
           "session": "SPRINT1",
           "display": "Sprint 1",
-          "date": "2021-09-04",
-          "time": null
+          "date": "2021-09-24",
+          "time": "08:35"
         },
         {
           "session": "SPRINT2",
           "display": "Sprint 2",
           "date": "2021-09-04",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2021-09-05",
-          "time": null,
+          "time": "08:40",
           "result": {
             "winner": "Dennis Hauger",
             "team": "Prema Racing"
@@ -319,14 +319,14 @@
         {
           "session": "SPRINT1",
           "display": "Sprint 1",
-          "date": "2021-09-25",
-          "time": null
+          "date": "2021-09-24",
+          "time": "13:20"
         },
         {
           "session": "RACE",
           "display": "Feature Race",
           "date": "2021-09-26",
-          "time": null,
+          "time": "05:55",
           "result": {
             "winner": "Jack Doohan",
             "team": "Trident"

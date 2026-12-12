@@ -26,7 +26,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-05-11",
-          "time": null,
+          "time": "08:15",
           "result": {
             "winner": "Robert Shwartzman",
             "team": "Prema Racing"
@@ -36,7 +36,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-05-12",
-          "time": null
+          "time": "08:15"
         }
       ],
       "result": {
@@ -69,7 +69,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-06-22",
-          "time": null,
+          "time": "08:30",
           "result": {
             "winner": "Jehan Daruvala",
             "team": "Prema Racing"
@@ -79,7 +79,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-06-23",
-          "time": null
+          "time": "07:55"
         }
       ],
       "result": {
@@ -112,7 +112,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-06-29",
-          "time": null,
+          "time": "08:25",
           "result": {
             "winner": "Jüri Vips",
             "team": "Hitech Grand Prix"
@@ -122,7 +122,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-06-30",
-          "time": null
+          "time": "07:35"
         }
       ],
       "result": {
@@ -155,7 +155,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-07-13",
-          "time": null,
+          "time": "08:25",
           "result": {
             "winner": "Jüri Vips",
             "team": "Hitech Grand Prix"
@@ -165,7 +165,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-07-14",
-          "time": null
+          "time": "07:35"
         }
       ],
       "result": {
@@ -198,7 +198,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-08-03",
-          "time": null,
+          "time": "14:45",
           "result": {
             "winner": "Christian Lundgaard",
             "team": "ART Grand Prix"
@@ -208,7 +208,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-08-04",
-          "time": null
+          "time": "08:00"
         }
       ],
       "result": {
@@ -241,7 +241,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-08-31",
-          "time": null,
+          "time": "08:35",
           "result": {
             "winner": "Pedro Piquet",
             "team": "Trident"
@@ -251,7 +251,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-09-01",
-          "time": null
+          "time": "09:00"
         }
       ],
       "result": {
@@ -284,7 +284,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-09-07",
-          "time": null,
+          "time": "08:30",
           "result": {
             "winner": "Robert Shwartzman",
             "team": "Prema Racing"
@@ -294,7 +294,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-09-08",
-          "time": null
+          "time": "07:30"
         }
       ],
       "result": {
@@ -327,7 +327,7 @@
           "session": "RACE",
           "display": "Feature Race",
           "date": "2019-09-28",
-          "time": null,
+          "time": "14:20",
           "result": {
             "winner": "Marcus Armstrong",
             "team": "Prema Racing"
@@ -337,7 +337,7 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2019-09-29",
-          "time": null
+          "time": "06:25"
         }
       ],
       "result": {
