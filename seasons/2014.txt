@@ -46,7 +46,7 @@ Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint:
 2014-08-23 TBD | Feature Race | Winner: Dean Stoneman | Team: Marussia Manor Racing
 2014-08-24 TBD | Sprint
 
-Round 7 | Italian Grand Prix | Autodromo Nazionale Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2014-09-05 TBD | Practice
 2014-09-06 TBD | Qualifying
 2014-09-06 TBD | Feature Race | Winner: Jimmy Eriksson | Team: Koiranen GP

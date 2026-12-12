@@ -53,7 +53,7 @@ Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint:
 2010-08-28 TBD | Feature Race | Winner: Robert Wickens | Team: Status Grand Prix
 2010-08-29 TBD | Sprint
 
-Round 8 | Italian Grand Prix | Autodromo Nazionale Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2010-09-10 TBD | Practice
 2010-09-11 TBD | Qualifying
 2010-09-11 TBD | Feature Race | Winner: Esteban Gutiérrez | Team: ART Grand Prix

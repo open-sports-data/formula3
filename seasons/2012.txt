@@ -53,7 +53,7 @@ Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint:
 2012-09-01 TBD | Feature Race | Winner: Daniel Abt | Team: Lotus GP
 2012-09-02 TBD | Sprint
 
-Round 8 | Italian Grand Prix | Autodromo Nazionale Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2012-09-07 TBD | Practice
 2012-09-08 TBD | Qualifying
 2012-09-08 TBD | Feature Race | Winner: Daniel Abt | Team: Lotus GP

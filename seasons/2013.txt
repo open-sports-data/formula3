@@ -47,7 +47,7 @@ Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint:
 2013-08-24 TBD | Feature Race | Winner: Daniil Kvyat | Team: MW Arden
 2013-08-25 TBD | Sprint
 
-Round 7 | Italian Grand Prix | Autodromo Nazionale Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
 2013-09-06 TBD | Practice
 2013-09-07 TBD | Qualifying
 2013-09-07 TBD | Feature Race | Winner: Daniil Kvyat | Team: MW Arden
