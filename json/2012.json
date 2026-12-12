@@ -1,0 +1,351 @@
+{
+  "competition": "Formula 3",
+  "season": 2012,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-05-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-05-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-05-12",
+          "time": null,
+          "result": {
+            "winner": "Mitch Evans",
+            "team": "MW Arden"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-05-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mitch Evans",
+        "team": "MW Arden"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-05-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-05-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-05-25",
+          "time": null,
+          "result": {
+            "winner": "Aaro Vainio",
+            "team": "Lotus GP"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Aaro Vainio",
+        "team": "Lotus GP"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Valencia Street Circuit",
+      "location": "Valencia",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-06-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-06-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-06-23",
+          "time": null,
+          "result": {
+            "winner": "Mitch Evans",
+            "team": "MW Arden"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-06-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mitch Evans",
+        "team": "MW Arden"
+      },
+      "country": "ES",
+      "official_name": "European Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-07-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-07-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-07-07",
+          "time": null,
+          "result": {
+            "winner": "António Félix da Costa",
+            "team": "Carlin"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-07-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "António Félix da Costa",
+        "team": "Carlin"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-07-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-07-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-07-21",
+          "time": null,
+          "result": {
+            "winner": "Patric Niederhauser",
+            "team": "Jenzer Motorsport"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-07-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Patric Niederhauser",
+        "team": "Jenzer Motorsport"
+      },
+      "country": "DE",
+      "official_name": "German Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-07-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-07-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-07-28",
+          "time": null,
+          "result": {
+            "winner": "António Félix da Costa",
+            "team": "Carlin"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-07-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "António Félix da Costa",
+        "team": "Carlin"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-08-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-09-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-09-01",
+          "time": null,
+          "result": {
+            "winner": "Daniel Abt",
+            "team": "Lotus GP"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-09-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Daniel Abt",
+        "team": "Lotus GP"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2012-09-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2012-09-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2012-09-08",
+          "time": null,
+          "result": {
+            "winner": "Daniel Abt",
+            "team": "Lotus GP"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2012-09-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Daniel Abt",
+        "team": "Lotus GP"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+# 2025 FIA Formula 3 Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
+# Coverage: finished rounds with Feature race winners and teams; session times where stated in the round articles, otherwise TBD.
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
+# Note: Spa-Francorchamps (round 8): the Feature race was abandoned after 2 laps due to poor weather and no official classification was released; only the pole-position points were awarded. The session is listed without a winner.
+
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes | Country: AU | Official: Australian Grand Prix
+2025-03-14 TBD | Practice
+2025-03-14 03:00 UTC | Qualifying
+2025-03-15 00:15 UTC | Sprint
+2025-03-15 22:05 UTC | Feature Race | Winner: Rafael Câmara | Team: Trident
+
+Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
+2025-04-11 TBD | Practice
+2025-04-11 TBD | Qualifying
+2025-04-12 TBD | Sprint
+2025-04-13 TBD | Feature Race | Winner: Rafael Câmara | Team: Trident
+
+Round 3 | Emilia Romagna Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: yes | Country: IT | Official: Emilia Romagna Grand Prix
+2025-05-16 TBD | Practice
+2025-05-16 TBD | Qualifying
+2025-05-17 TBD | Sprint
+2025-05-18 TBD | Feature Race | Winner: Santiago Ramos | Team: Van Amersfoort Racing
+
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes | Country: MC | Official: Monaco Grand Prix
+2025-05-22 TBD | Practice
+2025-05-23 09:05 UTC | Qualifying
+2025-05-24 08:45 UTC | Sprint
+2025-05-25 06:00 UTC | Feature Race | Winner: Nikola Tsolov | Team: Campos Racing
+
+Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2025-05-30 TBD | Practice
+2025-05-30 13:00 UTC | Qualifying
+2025-05-31 08:05 UTC | Sprint
+2025-06-01 06:30 UTC | Feature Race | Winner: Rafael Câmara | Team: Trident
+
+Round 6 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
+2025-06-27 TBD | Practice
+2025-06-27 13:00 UTC | Qualifying
+2025-06-28 08:05 UTC | Sprint
+2025-06-29 06:30 UTC | Feature Race | Winner: Martinius Stenshorne | Team: Hitech TGR
+
+Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2025-07-04 TBD | Practice
+2025-07-04 11:15 UTC | Qualifying
+2025-07-05 07:15 UTC | Sprint
+2025-07-06 08:30 UTC | Feature Race | Winner: Mari Boya | Team: Campos Racing
+
+Round 8 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
+2025-07-25 TBD | Practice
+2025-07-25 17:10 UTC | Qualifying
+2025-07-26 07:15 UTC | Sprint
+2025-07-27 06:30 UTC | Feature Race
+
+Round 9 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
+2025-08-01 TBD | Practice
+2025-08-01 13:00 UTC | Qualifying
+2025-08-02 08:05 UTC | Sprint
+2025-08-03 06:30 UTC | Feature Race | Winner: Rafael Câmara | Team: Trident
+
+Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2025-09-05 TBD | Practice
+2025-09-05 13:00 UTC | Qualifying
+2025-09-06 07:15 UTC | Sprint
+2025-09-07 06:15 UTC | Feature Race | Winner: Tasanapol Inthraphuvasak | Team: Campos Racing

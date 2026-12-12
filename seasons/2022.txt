@@ -1,0 +1,65 @@
+# 2022 FIA Formula 3 Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from the Wikipedia season article (CC BY-SA 4.0); session times from Wikipedia round articles where stated.
+# Coverage: finished rounds with Feature race winners and teams; session times where stated in the round articles, otherwise TBD.
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Feature Race | Winner: <driver> | Team: <team>   (finished Feature race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Practice, Qualifying, Sprint, Feature Race. Times are UTC.
+# Note: 2022-2023 format: Practice and Qualifying on Friday, Sprint on Saturday, Feature Race on Sunday.
+
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes | Country: BH | Official: Bahrain Grand Prix
+2022-03-18 TBD | Practice
+2022-03-18 TBD | Qualifying
+2022-03-19 TBD | Sprint
+2022-03-20 TBD | Feature Race | Winner: Victor Martins | Team: ART Grand Prix
+
+Round 2 | Emilia Romagna Grand Prix | Autodromo Internazionale Enzo e Dino Ferrari | Imola | Sprint: yes | Country: IT | Official: Emilia Romagna Grand Prix
+2022-04-22 TBD | Practice
+2022-04-22 TBD | Qualifying
+2022-04-23 TBD | Sprint
+2022-04-24 TBD | Feature Race | Winner: Roman Staněk | Team: Trident
+
+Round 3 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: yes | Country: ES | Official: Spanish Grand Prix
+2022-05-20 TBD | Practice
+2022-05-20 TBD | Qualifying
+2022-05-21 TBD | Sprint
+2022-05-22 TBD | Feature Race | Winner: Victor Martins | Team: ART Grand Prix
+
+Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: British Grand Prix
+2022-07-01 TBD | Practice
+2022-07-01 TBD | Qualifying
+2022-07-02 TBD | Sprint
+2022-07-03 TBD | Feature Race | Winner: Arthur Leclerc | Team: Prema Racing
+
+Round 5 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Austrian Grand Prix
+2022-07-08 TBD | Practice
+2022-07-08 TBD | Qualifying
+2022-07-09 TBD | Sprint
+2022-07-10 TBD | Feature Race | Winner: Isack Hadjar | Team: Hitech Grand Prix
+
+Round 6 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: yes | Country: HU | Official: Hungarian Grand Prix
+2022-07-29 TBD | Practice
+2022-07-29 TBD | Qualifying
+2022-07-30 TBD | Sprint
+2022-07-31 TBD | Feature Race | Winner: Alexander Smolyar | Team: MP Motorsport
+
+Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: Belgian Grand Prix
+2022-08-26 TBD | Practice
+2022-08-26 TBD | Qualifying
+2022-08-27 TBD | Sprint
+2022-08-28 TBD | Feature Race | Winner: Zane Maloney | Team: Trident
+
+Round 8 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: yes | Country: NL | Official: Dutch Grand Prix
+2022-09-02 TBD | Practice
+2022-09-02 TBD | Qualifying
+2022-09-03 TBD | Sprint
+2022-09-04 TBD | Feature Race | Winner: Zane Maloney | Team: Trident
+
+Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Italian Grand Prix
+2022-09-09 TBD | Practice
+2022-09-09 TBD | Qualifying
+2022-09-10 TBD | Sprint
+2022-09-11 TBD | Feature Race | Winner: Zane Maloney | Team: Trident

@@ -1,0 +1,351 @@
+{
+  "competition": "Formula 3",
+  "season": 2013,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-05-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-05-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-05-11",
+          "time": null,
+          "result": {
+            "winner": "Tio Ellinas",
+            "team": "Marussia Manor Racing"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-05-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tio Ellinas",
+        "team": "Marussia Manor Racing"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Ricardo Tormo",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-06-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-06-15",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-06-16",
+          "time": null,
+          "result": {
+            "winner": "Conor Daly",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-06-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Conor Daly",
+        "team": "ART Grand Prix"
+      },
+      "country": "ES",
+      "official_name": "Ricardo Tormo"
+    },
+    {
+      "round": 3,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-06-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-06-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-06-29",
+          "time": null,
+          "result": {
+            "winner": "Jack Harvey",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-06-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Harvey",
+        "team": "ART Grand Prix"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-07-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-07-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-07-06",
+          "time": null,
+          "result": {
+            "winner": "Facu Regalia",
+            "team": "ART Grand Prix"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-07-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Facu Regalia",
+        "team": "ART Grand Prix"
+      },
+      "country": "DE",
+      "official_name": "German Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-07-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-07-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-07-27",
+          "time": null,
+          "result": {
+            "winner": "Aaro Vainio",
+            "team": "Koiranen GP"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-07-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Aaro Vainio",
+        "team": "Koiranen GP"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-08-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-08-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-08-24",
+          "time": null,
+          "result": {
+            "winner": "Daniil Kvyat",
+            "team": "MW Arden"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-08-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Daniil Kvyat",
+        "team": "MW Arden"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-09-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-09-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-09-07",
+          "time": null,
+          "result": {
+            "winner": "Daniil Kvyat",
+            "team": "MW Arden"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-09-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Daniil Kvyat",
+        "team": "MW Arden"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2013-11-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2013-11-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2013-11-02",
+          "time": null,
+          "result": {
+            "winner": "Daniil Kvyat",
+            "team": "MW Arden"
+          }
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2013-11-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Daniil Kvyat",
+        "team": "MW Arden"
+      },
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
+    }
+  ]
+}

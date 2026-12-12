@@ -1,0 +1,437 @@
+{
+  "competition": "Formula 3",
+  "season": 2024,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-02-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-02-29",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-03-01",
+          "time": "10:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-03-02",
+          "time": "09:00",
+          "result": {
+            "winner": "Luke Browning",
+            "team": "Hitech Pulse-Eight"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Luke Browning",
+        "team": "Hitech Pulse-Eight"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-03-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-03-22",
+          "time": "03:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-03-23",
+          "time": "00:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-03-23",
+          "time": "22:05",
+          "result": {
+            "winner": "Dino Beganovic",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dino Beganovic",
+        "team": "Prema Racing"
+      },
+      "country": "AU",
+      "official_name": "Australian Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Emilia Romagna Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-05-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-05-17",
+          "time": "13:05"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-05-18",
+          "time": "08:05"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-05-19",
+          "time": "06:35",
+          "result": {
+            "winner": "Sami Meguetounif",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sami Meguetounif",
+        "team": "Trident"
+      },
+      "country": "IT",
+      "official_name": "Emilia Romagna Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-05-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-05-24",
+          "time": "09:05"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-05-25",
+          "time": "08:45"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-05-26",
+          "time": "06:00",
+          "result": {
+            "winner": "Gabriele Minì",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gabriele Minì",
+        "team": "Prema Racing"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-06-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-06-21",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-06-22",
+          "time": "08:40"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-06-23",
+          "time": "08:05",
+          "result": {
+            "winner": "Arvid Lindblad",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arvid Lindblad",
+        "team": "Prema Racing"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-06-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-06-28",
+          "time": "12:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-06-29",
+          "time": "07:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-06-30",
+          "time": "06:30",
+          "result": {
+            "winner": "Luke Browning",
+            "team": "Hitech Pulse-Eight"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Luke Browning",
+        "team": "Hitech Pulse-Eight"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-07-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-07-05",
+          "time": "13:05"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-07-06",
+          "time": "17:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-07-07",
+          "time": "07:20",
+          "result": {
+            "winner": "Arvid Lindblad",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arvid Lindblad",
+        "team": "Prema Racing"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-07-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-07-19",
+          "time": "13:05"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-07-20",
+          "time": "07:50"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-07-21",
+          "time": "06:25",
+          "result": {
+            "winner": "Nikola Tsolov",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Nikola Tsolov",
+        "team": "ART Grand Prix"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-07-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-07-26",
+          "time": "13:05"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-07-27",
+          "time": "07:50"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-07-28",
+          "time": "06:30",
+          "result": {
+            "winner": "Callum Voisin",
+            "team": "Rodin Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Callum Voisin",
+        "team": "Rodin Motorsport"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2024-08-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2024-08-30",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2024-08-31",
+          "time": "07:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2024-09-01",
+          "time": "06:30",
+          "result": {
+            "winner": "Sami Meguetounif",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sami Meguetounif",
+        "team": "Trident"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    }
+  ]
+}

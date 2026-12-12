@@ -1,0 +1,394 @@
+{
+  "competition": "Formula 3",
+  "season": 2023,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-03-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-03-03",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-03-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-03-05",
+          "time": null,
+          "result": {
+            "winner": "Gabriel Bortoleto",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gabriel Bortoleto",
+        "team": "Trident"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-03-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-03-31",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-04-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-04-02",
+          "time": null,
+          "result": {
+            "winner": "Gabriel Bortoleto",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gabriel Bortoleto",
+        "team": "Trident"
+      },
+      "country": "AU",
+      "official_name": "Australian Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-05-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-05-26",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-05-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-05-28",
+          "time": null,
+          "result": {
+            "winner": "Gabriele Minì",
+            "team": "Hitech Pulse-Eight"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Gabriele Minì",
+        "team": "Hitech Pulse-Eight"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-06-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-06-02",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-06-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-06-04",
+          "time": null,
+          "result": {
+            "winner": "Pepe Martí",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Pepe Martí",
+        "team": "Campos Racing"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-06-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-06-30",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-07-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-07-02",
+          "time": null,
+          "result": {
+            "winner": "Zak O'Sullivan",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Zak O'Sullivan",
+        "team": "Prema Racing"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-07-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-07-07",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-07-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-07-09",
+          "time": null,
+          "result": {
+            "winner": "Oliver Goethe",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Oliver Goethe",
+        "team": "Trident"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-07-21",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-07-21",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-07-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-07-23",
+          "time": null,
+          "result": {
+            "winner": "Zak O'Sullivan",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Zak O'Sullivan",
+        "team": "Prema Racing"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-07-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-07-28",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-07-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-07-30",
+          "time": null,
+          "result": {
+            "winner": "Taylor Barnard",
+            "team": "Jenzer Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Taylor Barnard",
+        "team": "Jenzer Motorsport"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2023-09-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-09-01",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-09-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2023-09-03",
+          "time": null,
+          "result": {
+            "winner": "Jonny Edgar",
+            "team": "MP Motorsport"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jonny Edgar",
+        "team": "MP Motorsport"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    }
+  ]
+}

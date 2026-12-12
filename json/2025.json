@@ -1,0 +1,430 @@
+{
+  "competition": "Formula 3",
+  "season": 2025,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-03-14",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-03-14",
+          "time": "03:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-03-15",
+          "time": "00:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-03-15",
+          "time": "22:05",
+          "result": {
+            "winner": "Rafael Câmara",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rafael Câmara",
+        "team": "Trident"
+      },
+      "country": "AU",
+      "official_name": "Australian Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-04-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-04-11",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-04-12",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-04-13",
+          "time": null,
+          "result": {
+            "winner": "Rafael Câmara",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rafael Câmara",
+        "team": "Trident"
+      },
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Emilia Romagna Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-05-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-16",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-05-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-05-18",
+          "time": null,
+          "result": {
+            "winner": "Santiago Ramos",
+            "team": "Van Amersfoort Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Santiago Ramos",
+        "team": "Van Amersfoort Racing"
+      },
+      "country": "IT",
+      "official_name": "Emilia Romagna Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-05-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-23",
+          "time": "09:05"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-05-24",
+          "time": "08:45"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-05-25",
+          "time": "06:00",
+          "result": {
+            "winner": "Nikola Tsolov",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Nikola Tsolov",
+        "team": "Campos Racing"
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-05-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-30",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-05-31",
+          "time": "08:05"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-06-01",
+          "time": "06:30",
+          "result": {
+            "winner": "Rafael Câmara",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rafael Câmara",
+        "team": "Trident"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-06-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-06-27",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-06-28",
+          "time": "08:05"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-06-29",
+          "time": "06:30",
+          "result": {
+            "winner": "Martinius Stenshorne",
+            "team": "Hitech TGR"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Martinius Stenshorne",
+        "team": "Hitech TGR"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-07-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-07-04",
+          "time": "11:15"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-07-05",
+          "time": "07:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-07-06",
+          "time": "08:30",
+          "result": {
+            "winner": "Mari Boya",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Mari Boya",
+        "team": "Campos Racing"
+      },
+      "country": "GB",
+      "official_name": "British Grand Prix"
+    },
+    {
+      "round": 8,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-07-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-07-25",
+          "time": "17:10"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-07-26",
+          "time": "07:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-07-27",
+          "time": "06:30"
+        }
+      ],
+      "result": null,
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 9,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-08-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-08-01",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-08-02",
+          "time": "08:05"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-08-03",
+          "time": "06:30",
+          "result": {
+            "winner": "Rafael Câmara",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rafael Câmara",
+        "team": "Trident"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 10,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2025-09-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-09-05",
+          "time": "13:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-09-06",
+          "time": "07:15"
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2025-09-07",
+          "time": "06:15",
+          "result": {
+            "winner": "Tasanapol Inthraphuvasak",
+            "team": "Campos Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tasanapol Inthraphuvasak",
+        "team": "Campos Racing"
+      },
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
+    }
+  ]
+}

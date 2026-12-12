@@ -1,0 +1,344 @@
+{
+  "competition": "Formula 3",
+  "season": 2021,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-05-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-05-07",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint 1",
+          "date": "2021-05-08",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint 2",
+          "date": "2021-05-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-05-09",
+          "time": null,
+          "result": {
+            "winner": "Dennis Hauger",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dennis Hauger",
+        "team": "Prema Racing"
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
+    },
+    {
+      "round": 2,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-06-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-06-18",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint 1",
+          "date": "2021-06-19",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint 2",
+          "date": "2021-06-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-06-20",
+          "time": null,
+          "result": {
+            "winner": "Jack Doohan",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Doohan",
+        "team": "Trident"
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
+    },
+    {
+      "round": 3,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-07-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-07-02",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint 1",
+          "date": "2021-07-03",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint 2",
+          "date": "2021-07-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-07-04",
+          "time": null,
+          "result": {
+            "winner": "Frederik Vesti",
+            "team": "ART Grand Prix"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Frederik Vesti",
+        "team": "ART Grand Prix"
+      },
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
+    },
+    {
+      "round": 4,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-07-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-07-30",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint 1",
+          "date": "2021-07-31",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint 2",
+          "date": "2021-07-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-08-01",
+          "time": null,
+          "result": {
+            "winner": "Dennis Hauger",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dennis Hauger",
+        "team": "Prema Racing"
+      },
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-08-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-08-27",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint 1",
+          "date": "2021-08-28",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint 2",
+          "date": "2021-08-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-08-29",
+          "time": null,
+          "result": {
+            "winner": "Jack Doohan",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Doohan",
+        "team": "Trident"
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
+    },
+    {
+      "round": 6,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-09-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-09-03",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint 1",
+          "date": "2021-09-04",
+          "time": null
+        },
+        {
+          "session": "SPRINT2",
+          "display": "Sprint 2",
+          "date": "2021-09-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-09-05",
+          "time": null,
+          "result": {
+            "winner": "Dennis Hauger",
+            "team": "Prema Racing"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dennis Hauger",
+        "team": "Prema Racing"
+      },
+      "country": "NL",
+      "official_name": "Dutch Grand Prix"
+    },
+    {
+      "round": 7,
+      "grand_prix": "Russian Grand Prix",
+      "circuit": "Sochi Autodrom",
+      "location": "Sochi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "2021-09-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2021-09-24",
+          "time": null
+        },
+        {
+          "session": "SPRINT1",
+          "display": "Sprint 1",
+          "date": "2021-09-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Feature Race",
+          "date": "2021-09-26",
+          "time": null,
+          "result": {
+            "winner": "Jack Doohan",
+            "team": "Trident"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jack Doohan",
+        "team": "Trident"
+      },
+      "country": "RU",
+      "official_name": "Russian Grand Prix"
+    }
+  ]
+}
